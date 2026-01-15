@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+lib/
+
+# Build outputs
+out/
+dist/
+build/
+cache/
+artifacts/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Foundry
+broadcast/
